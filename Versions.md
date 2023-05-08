@@ -1,3 +1,15 @@
+# v1.5.0
+
+* [#7](../issues/7) - Exposed some diagram settings to the UI
+
+---
+
+# v1.4.3
+
+* [#5](../issues/5) - shorten() broken by null interface names
+
+---
+
 # v1.4.2
 
 * [#4](../issues/4) - Expose zoom in/out buttons for diagram
