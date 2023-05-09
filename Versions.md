@@ -1,3 +1,10 @@
+# v1.5.1
+
+
+* [#9](../issues/9) - Local interface not detected on IOS-XR CDP detail output
+
+---
+
 # v1.5.0
 
 * [#7](../issues/7) - Exposed some diagram settings to the UI
