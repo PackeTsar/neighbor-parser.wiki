@@ -1,5 +1,17 @@
-# v1.5.1
+# v1.6.0
 
+### New Features
+* [#7](../issues/7) - New range widgets for diagram controls, added sibling gap control
+* [#11](../issues/11) - Added SVG export
+
+### Bug Fixes
+* [#8](../issues/8) - Added instructions for diagrams
+* [#12](../issues/12) - Zoom controls in settings window stage settings, no live controls
+* [#13](../issues/13) - Diagram settings window now draggable only from header
+
+---
+
+# v1.5.1
 
 * [#9](../issues/9) - Local interface not detected on IOS-XR CDP detail output
 
