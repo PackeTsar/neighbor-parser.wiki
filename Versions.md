@@ -1,3 +1,9 @@
+# v1.6.1
+
+* [#11](../issues/11) - Fixed SVG export encoding
+
+---
+
 # v1.6.0
 
 ### New Features
