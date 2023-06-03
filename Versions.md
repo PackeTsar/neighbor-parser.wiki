@@ -1,3 +1,10 @@
+# v1.7.0
+
+### New Features
+* [#10](../issues/10) - Dragging/panning on the diagram enabled (thank you to @IshaanShettigar)
+
+---
+
 # v1.6.1
 
 * [#11](../issues/11) - Fixed SVG export encoding
